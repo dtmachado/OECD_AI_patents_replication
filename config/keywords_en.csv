@@ -1,0 +1,275 @@
+keyword,pattern_type
+action recognition,phrase
+activity recognition,phrase
+adaboost,phrase
+adaptive boosting,phrase
+adversarial learning,phrase
+adversarial network,phrase
+ai algorithm,phrase
+ai chipset,phrase
+algorithmic of ai,phrase
+ambient intelligence,phrase
+answer set program,phrase
+ant colony,phrase
+ant colony optimisation,phrase
+artificial bee colony algorithm,phrase
+artificial evolution,phrase
+artificial intelligence,phrase
+artificial neural network,phrase
+association rule,phrase
+attention (…) transformer,gap
+attention based,phrase
+autoencoder,phrase
+automated planning,phrase
+automated scheduling,phrase
+autonomic computing,phrase
+autonomous car,phrase
+autonomous vehicle,phrase
+autonomous weapon,phrase
+backpropagation,phrase
+bayes network,phrase
+Bayesian learning,phrase
+bayesian network,phrase
+bee colony,phrase
+blind signal separation,phrase
+bootstrap aggregation,phrase
+brain computer interface,phrase
+brownboost,phrase
+classification tree,phrase
+cluster analysis,phrase
+cognitive automation,phrase
+cognitive computing,phrase
+cognitive insight system,phrase
+cognitive modelling,phrase
+cognitive robotic,phrase
+collaborative filtering,phrase
+collision avoidance,phrase
+community detection,phrase
+computational intelligence,phrase
+computational pathology,phrase
+computer vision,phrase
+connectionis,prefix
+convolutional neural,phrase
+convolutional neural network,phrase
+decision model,phrase
+decision tree,phrase
+deep belief network,phrase
+deep convolutional neural network,phrase
+deep learning,phrase
+deep learning model,phrase
+deep neural,phrase
+deep neural network,phrase
+deep reinforcement learning,phrase
+dictionary learning,phrase
+differential evolution algorithm,phrase
+diffusion model,phrase
+dimensionality reduction,phrase
+driverless car,phrase
+driverless vehicle,phrase
+dynamic time warping,phrase
+embedding,phrase
+emotion recognition,phrase
+ensemble learning,phrase
+evolutionary algorithm,phrase
+evolutionary computation,phrase
+evolutionary robotic,phrase
+expert system,phrase
+extreme machine learning,phrase
+face recognition,phrase
+facial expression recognition,phrase
+factorisation machine,phrase
+feature engineering,phrase
+feature extraction,phrase
+feature learning,phrase
+feature selection,phrase
+federated learning,phrase
+firefly algorithm,phrase
+fuzzy c,phrase
+fuzzy environment,phrase
+fuzzy logic,phrase
+fuzzy number,phrase
+fuzzy set,phrase
+fuzzy system,phrase
+gaussian mixture model,phrase
+gaussian process,phrase
+generation model,phrase
+generative adversarial network,phrase
+generative ai,phrase
+genetic algorithm,phrase
+genetic programming,phrase
+gesture recognition,phrase
+gradient boosting,phrase
+gradient tree boosting,phrase
+graph convolutional network,phrase
+graph neural,phrase
+graph neural network,phrase
+graphical model,phrase
+gravitational search algorithm,phrase
+hebbian learning,phrase
+hidden markov model,phrase
+hierarchical clustering,phrase
+high dimensional data,phrase
+high dimensional feature,phrase
+high dimensional input,phrase
+high dimensional model,phrase
+Hough transformer,phrase
+human action recognition,phrase
+human activity recognition,phrase
+human aware artificial intelligence,phrase
+human robot interaction,phrase
+humanoid robot,phrase
+hybrid ai,phrase
+image classification,phrase
+image processing,phrase
+image recognition,phrase
+image retrieval,phrase
+image segmentation,phrase
+independent component analysis,phrase
+inductive logic,phrase
+inductive logic programm,prefix
+inductive monitoring,phrase
+instance based learning,phrase
+intelligence augmentation,phrase
+intelligent agent,phrase
+intelligent classifier,phrase
+intelligent geometric computing,phrase
+intelligent infrastructure,phrase
+intelligent software agent,phrase
+intelligent system,phrase
+intuitionistic fuzzy set,phrase
+K means,phrase
+Kernel learning,phrase
+language (…) transformer,gap
+language model,phrase
+large language,phrase
+large language model,phrase
+latent dirichlet allocation,phrase
+latent semantic analysis,phrase
+latent variable,phrase
+layered control system,phrase
+learning (…) transformer,gap
+learning algorithm,phrase
+learning automata,phrase
+learning model,phrase
+link prediction,phrase
+llm,phrase
+logistic regression,phrase
+logitboost,phrase
+long short term memory,phrase
+lpboost,phrase
+machine intelligence,phrase
+machine learning,phrase
+machine learning model,phrase
+machine translation,phrase
+machine vision,phrase
+madaboost,phrase
+MapReduce,phrase
+Markovian,phrase
+memetic algorithm,phrase
+meta learning,phrase
+model training,phrase
+motion planning,phrase
+multi agent system,phrase
+multi label classification,phrase
+multi layer perceptron,phrase
+multi objective evolutionary algorithm,phrase
+multi objective optimisation,phrase
+multi sensor fusion,phrase
+multi task learning,phrase
+multilayer perceptron,phrase
+multinomial naïve Bayes,phrase
+naïve Bayes classifier,phrase
+natural gradient,phrase
+natural language,phrase
+natural language generation,phrase
+natural language processing,phrase
+natural language understanding,phrase
+nearest neighbour algorithm,phrase
+neural architecture search,phrase
+neural machine translation,phrase
+neural network,phrase
+neural network cnn,phrase
+neural network model,phrase
+neural radiance field,phrase
+neural turing,phrase
+neural turing machine,phrase
+neuromorphic architecture,phrase
+neuromorphic computing,phrase
+neuromorphic engineering,phrase
+non negative matrix factorisation,phrase
+object detection,phrase
+object recognition,phrase
+obstacle avoidance,phrase
+one class learning,phrase
+one shot learning,phrase
+optical character recognition,phrase
+optimisation for learning,phrase
+optimization for learning,phrase
+particle swarm optimisation,phrase
+pattern recognition,phrase
+pedestrian detection,phrase
+planning algorithm,phrase
+policy gradient method,phrase
+Q learning,phrase
+random field,phrase
+random forest,phrase
+rankboost,phrase
+recommender system,phrase
+recurrent neural network,phrase
+regression tree,phrase
+reinforcement learning,phrase
+relational learning,phrase
+representation learning,phrase
+robot interaction,phrase
+robot learning,phrase
+rough set,phrase
+rule based learning,phrase
+rule learning,phrase
+self driving car,phrase
+self organising map,phrase
+self organising structure,phrase
+semi supervised learning,phrase
+semi supervised training,phrase
+sensor data fusion,phrase
+sensor fusion,phrase
+sentiment analysis,phrase
+service robot,phrase
+similarity learning,phrase
+simultaneous localisation mapping,phrase
+single linkage clustering,phrase
+sparse representation,phrase
+spectral clustering,phrase
+speech recognition,phrase
+speech synthesis,phrase
+speech to text,phrase
+stacked generalisation,phrase
+statistical relational learning,phrase
+stochastic gradient,phrase
+stochastic gradient descent,phrase
+supervised learning,phrase
+supervised training,phrase
+support vector machine,phrase
+support vector regression,phrase
+swarm intelligence,phrase
+swarm optimization,phrase
+t s fuzzy system,phrase
+Takagi Sugeno fuzzy system,phrase
+temporal difference learning,phrase
+text mining,phrase
+text to speech,phrase
+topic model,phrase
+totalboost,phrase
+training data,phrase
+trajectory planning,phrase
+trajectory tracking,phrase
+transfer learning,phrase
+trust region policy optimisation,phrase
+unmanned aerial vehicle,phrase
+unsupervised learning,phrase
+unsupervised training,phrase
+variational inference,phrase
+vconvolutional neural,phrase
+vector machine,phrase
+virtual assistant,phrase
+visual servoing,phrase
+xgboost,phrase

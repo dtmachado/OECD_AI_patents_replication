@@ -1,0 +1,582 @@
+keyword_en,term
+action recognition,handlungserkennung
+action recognition,aktionserkennung
+activity recognition,aktivitätserkennung
+adaptive boosting,adaptives boosting
+adversarial learning,gegnerisches lernen
+adversarial learning,adversariales lernen
+adversarial network,gegnerisches netzwerk
+adversarial network,gegnerisches netz
+adversarial network,adversariales netzwerk
+adversarial network,adversariales netz
+ai algorithm,ki-algorithmus
+ai algorithm,ki algorithmus
+ai chipset,ki-chip
+ai chipset,ki-chipsatz
+ai chipset,ki chip
+algorithmic of ai,ki-algorithmik
+algorithmic of ai,algorithmik der künstlichen intelligenz
+ambient intelligence,umgebungsintelligenz
+answer set program,antwortmengenprogrammierung
+answer set program,antwortmengenprogramm
+ant colony,ameisenkolonie
+ant colony,ameisenalgorithmus
+ant colony optimisation,ameisenkolonieoptimierung
+ant colony optimisation,ameisenkolonie-optimierung
+ant colony optimisation,ameisenalgorithmus
+artificial bee colony algorithm,künstlicher bienenvolk-algorithmus
+artificial bee colony algorithm,bienenkolonie-algorithmus
+artificial bee colony algorithm,bienenvolkalgorithmus
+artificial evolution,künstliche evolution
+artificial intelligence,künstliche intelligenz
+artificial intelligence,künstlichen intelligenz
+artificial neural network,künstliches neuronales netz
+artificial neural network,künstliches neuronales netzwerk
+artificial neural network,künstlichen neuronalen netzes
+artificial neural network,künstliche neuronale netze
+association rule,assoziationsregel
+attention (…) transformer,aufmerksamkeit (…) transformer
+attention (…) transformer,aufmerksamkeitsmechanismus (…) transformer
+attention based,aufmerksamkeitsbasiert
+attention based,aufmerksamkeitsmechanismus
+autoencoder,autokodierer
+autoencoder,autoenkodierer
+automated planning,automatisierte planung
+automated planning,automatische planung
+automated scheduling,automatisierte ablaufplanung
+automated scheduling,automatische ablaufplanung
+autonomic computing,autonomes rechnen
+autonomic computing,autonomic computing
+autonomous car,autonomes auto
+autonomous car,autonomer pkw
+autonomous car,autonomes kraftfahrzeug
+autonomous vehicle,autonomes fahrzeug
+autonomous vehicle,autonom fahrendes fahrzeug
+autonomous vehicle,autonomen fahrzeugs
+autonomous weapon,autonome waffe
+autonomous weapon,autonomes waffensystem
+backpropagation,fehlerrückführung
+backpropagation,rückpropagierung
+backpropagation,rückwärtspropagierung
+bayes network,bayes-netz
+bayes network,bayes-netzwerk
+bayes network,bayessches netz
+Bayesian learning,bayessches lernen
+Bayesian learning,bayes-lernen
+bayesian network,bayessches netz
+bayesian network,bayessches netzwerk
+bayesian network,bayes-netz
+bayesian network,bayes-netzwerk
+bee colony,bienenkolonie
+bee colony,bienenvolk
+blind signal separation,blinde signaltrennung
+blind signal separation,blinde quellentrennung
+bootstrap aggregation,bootstrap-aggregation
+brain computer interface,gehirn-computer-schnittstelle
+brain computer interface,hirn-computer-schnittstelle
+brain computer interface,gehirn-maschine-schnittstelle
+classification tree,klassifikationsbaum
+classification tree,klassifizierungsbaum
+classification tree,entscheidungsbaum
+cluster analysis,clusteranalyse
+cluster analysis,clusteringanalyse
+cognitive automation,kognitive automatisierung
+cognitive computing,kognitives rechnen
+cognitive computing,kognitive datenverarbeitung
+cognitive insight system,kognitives erkenntnissystem
+cognitive modelling,kognitive modellierung
+cognitive robotic,kognitive robotik
+cognitive robotic,kognitiver roboter
+collaborative filtering,kollaboratives filtern
+collaborative filtering,kollaborative filterung
+collision avoidance,kollisionsvermeidung
+collision avoidance,kollisionsverhinderung
+community detection,gemeinschaftserkennung
+community detection,community-erkennung
+computational intelligence,computational intelligence
+computational intelligence,rechnergestützte intelligenz
+computational pathology,computergestützte pathologie
+computational pathology,digitale pathologie
+computer vision,maschinelles sehen
+computer vision,computer-vision
+computer vision,rechnersehen
+computer vision,bildverstehen
+connectionis,konnektionismus
+connectionis,konnektionistisch
+connectionis,konnektionistisches modell
+convolutional neural,faltendes neuronales
+convolutional neural,faltungsneuronales
+convolutional neural,faltungsnetz
+convolutional neural,faltungsnetzwerk
+convolutional neural network,faltendes neuronales netz
+convolutional neural network,faltendes neuronales netzwerk
+convolutional neural network,faltungsneuronales netz
+convolutional neural network,faltungsneuronales netzwerk
+convolutional neural network,faltungsnetzwerk
+decision model,entscheidungsmodell
+decision tree,entscheidungsbaum
+decision tree,entscheidungsbäume
+deep belief network,tiefes glaubensnetz
+deep belief network,deep-belief-netz
+deep convolutional neural network,tiefes faltendes neuronales netz
+deep convolutional neural network,tiefes faltendes neuronales netzwerk
+deep convolutional neural network,tiefes faltungsneuronales netz
+deep convolutional neural network,tiefes faltungsnetzwerk
+deep learning,tiefes lernen
+deep learning,tiefenlernen
+deep learning model,deep-learning-modell
+deep learning model,tiefenlernmodell
+deep neural,tiefes neuronales
+deep neural,tiefen neuronalen
+deep neural,tiefe neuronale
+deep neural network,tiefes neuronales netz
+deep neural network,tiefes neuronales netzwerk
+deep neural network,tiefe neuronale netze
+deep neural network,tiefen neuronalen netzes
+deep reinforcement learning,tiefes bestärkendes lernen
+deep reinforcement learning,tiefes verstärkungslernen
+deep reinforcement learning,deep-reinforcement-learning
+dictionary learning,wörterbuchlernen
+dictionary learning,lernen eines wörterbuchs
+differential evolution algorithm,differentielle evolution
+differential evolution algorithm,differenzielle evolution
+differential evolution algorithm,differentieller evolutionsalgorithmus
+diffusion model,diffusionsmodell
+dimensionality reduction,dimensionalitätsreduktion
+dimensionality reduction,dimensionsreduktion
+dimensionality reduction,dimensionsreduzierung
+dimensionality reduction,dimensionalitätsreduzierung
+driverless car,fahrerloses auto
+driverless car,fahrerloser pkw
+driverless car,fahrerloses kraftfahrzeug
+driverless vehicle,fahrerloses fahrzeug
+driverless vehicle,führerloses fahrzeug
+driverless vehicle,fahrerlosen fahrzeugs
+dynamic time warping,dynamische zeitverzerrung
+dynamic time warping,dynamische zeitnormierung
+embedding,einbettungsvektor
+embedding,vektoreinbettung
+embedding,worteinbettung
+embedding,merkmalseinbettung
+emotion recognition,emotionserkennung
+emotion recognition,gefühlserkennung
+ensemble learning,ensemble-lernen
+ensemble learning,ensemblelernen
+evolutionary algorithm,evolutionärer algorithmus
+evolutionary algorithm,evolutionäre algorithmen
+evolutionary algorithm,evolutionsalgorithmus
+evolutionary computation,evolutionäre berechnung
+evolutionary computation,evolutionäres rechnen
+evolutionary robotic,evolutionäre robotik
+expert system,expertensystem
+extreme machine learning,extreme learning machine
+extreme machine learning,extremes maschinelles lernen
+face recognition,gesichtserkennung
+facial expression recognition,gesichtsausdruckserkennung
+facial expression recognition,mimikerkennung
+facial expression recognition,erkennung von gesichtsausdrücken
+factorisation machine,faktorisierungsmaschine
+feature engineering,merkmalskonstruktion
+feature engineering,merkmalsgenerierung
+feature extraction,merkmalsextraktion
+feature extraction,merkmalsgewinnung
+feature extraction,merkmalsextrahierung
+feature learning,merkmalslernen
+feature learning,merkmalslernens
+feature selection,merkmalsauswahl
+feature selection,merkmalsselektion
+federated learning,föderiertes lernen
+federated learning,föderierten lernens
+federated learning,föderales lernen
+firefly algorithm,glühwürmchen-algorithmus
+firefly algorithm,glühwürmchenalgorithmus
+fuzzy c,fuzzy-c-means
+fuzzy c,fuzzy-c-mittelwert
+fuzzy environment,unscharfe umgebung
+fuzzy environment,fuzzy-umgebung
+fuzzy logic,fuzzy-logik
+fuzzy logic,fuzzylogik
+fuzzy logic,unscharfe logik
+fuzzy number,fuzzy-zahl
+fuzzy number,unscharfe zahl
+fuzzy set,fuzzy-menge
+fuzzy set,unscharfe menge
+fuzzy system,fuzzy-system
+fuzzy system,unscharfes system
+gaussian mixture model,gaußsches mischmodell
+gaussian mixture model,gauß-mischmodell
+gaussian mixture model,gaußsches mischungsmodell
+gaussian process,gaußprozess
+gaussian process,gauß-prozess
+gaussian process,gaußscher prozess
+generation model,generierungsmodell
+generation model,erzeugungsmodell
+generative adversarial network,generatives gegnerisches netzwerk
+generative adversarial network,generatives gegnerisches netz
+generative adversarial network,erzeugendes gegnerisches netzwerk
+generative ai,generative ki
+generative ai,generative künstliche intelligenz
+genetic algorithm,genetischer algorithmus
+genetic algorithm,genetische algorithmen
+genetic algorithm,genetischen algorithmus
+genetic programming,genetische programmierung
+gesture recognition,gestenerkennung
+gradient boosting,gradientenverstärkung
+gradient boosting,gradienten-boosting
+gradient tree boosting,gradientenbaum-boosting
+graph convolutional network,graph-faltungsnetzwerk
+graph convolutional network,graphenfaltungsnetzwerk
+graph convolutional network,graph-faltungsnetz
+graph neural,graphenneuronal
+graph neural,neuronales graphennetz
+graph neural network,neuronales graphennetz
+graph neural network,neuronales graphennetzwerk
+graph neural network,graphen-neuronales netz
+graph neural network,graph-neuronales netzwerk
+graphical model,graphisches modell
+graphical model,grafisches modell
+gravitational search algorithm,gravitationssuchalgorithmus
+gravitational search algorithm,gravitations-suchalgorithmus
+hebbian learning,hebbsches lernen
+hebbian learning,hebb-lernen
+hebbian learning,hebbsche lernregel
+hidden markov model,verborgenes markov-modell
+hidden markov model,hidden-markov-modell
+hidden markov model,verstecktes markov-modell
+hierarchical clustering,hierarchisches clustering
+hierarchical clustering,hierarchische clusteranalyse
+hierarchical clustering,hierarchische clusterbildung
+high dimensional data,hochdimensionale daten
+high dimensional data,hochdimensionaler daten
+high dimensional feature,hochdimensionales merkmal
+high dimensional feature,hochdimensionale merkmale
+high dimensional input,hochdimensionale eingabe
+high dimensional input,hochdimensionale eingangsdaten
+high dimensional model,hochdimensionales modell
+Hough transformer,hough-transformation
+Hough transformer,hough-transformierte
+human action recognition,erkennung menschlicher handlungen
+human action recognition,menschliche handlungserkennung
+human activity recognition,erkennung menschlicher aktivitäten
+human activity recognition,menschliche aktivitätserkennung
+human aware artificial intelligence,menschenbewusste künstliche intelligenz
+human robot interaction,mensch-roboter-interaktion
+human robot interaction,mensch-roboter-kollaboration
+humanoid robot,humanoider roboter
+humanoid robot,humanoiden roboters
+hybrid ai,hybride ki
+hybrid ai,hybride künstliche intelligenz
+image classification,bildklassifizierung
+image classification,bildklassifikation
+image processing,bildverarbeitung
+image recognition,bilderkennung
+image retrieval,bildabruf
+image retrieval,bildsuche
+image retrieval,bildrecherche
+image segmentation,bildsegmentierung
+image segmentation,bildsegmentation
+independent component analysis,unabhängigkeitsanalyse
+independent component analysis,analyse unabhängiger komponenten
+independent component analysis,unabhängige komponentenanalyse
+inductive logic,induktive logik
+inductive logic programm,induktive logikprogrammierung
+inductive logic programm,induktive logische programmierung
+inductive monitoring,induktive überwachung
+instance based learning,instanzbasiertes lernen
+intelligence augmentation,intelligenzverstärkung
+intelligence augmentation,intelligenzerweiterung
+intelligent agent,intelligenter agent
+intelligent agent,intelligenten agenten
+intelligent classifier,intelligenter klassifikator
+intelligent classifier,intelligenter klassifizierer
+intelligent geometric computing,intelligente geometrische berechnung
+intelligent infrastructure,intelligente infrastruktur
+intelligent software agent,intelligenter softwareagent
+intelligent software agent,intelligenter software-agent
+intelligent system,intelligentes system
+intelligent system,intelligenten systems
+intuitionistic fuzzy set,intuitionistische fuzzy-menge
+intuitionistic fuzzy set,intuitionistische unscharfe menge
+K means,k-means
+K means,k-mittelwert
+K means,k-means-algorithmus
+Kernel learning,kernlernen
+Kernel learning,kernel-lernen
+Kernel learning,kernbasiertes lernen
+language (…) transformer,sprach (…) transformer
+language (…) transformer,sprachmodell (…) transformer
+language (…) transformer,sprache (…) transformer
+language model,sprachmodell
+language model,sprachmodells
+large language,große sprachmodell
+large language,großes sprachmodell
+large language,großen sprachmodell
+large language model,großes sprachmodell
+large language model,große sprachmodelle
+large language model,großen sprachmodells
+latent dirichlet allocation,latente dirichlet-allokation
+latent dirichlet allocation,latente dirichlet-zuordnung
+latent semantic analysis,latente semantische analyse
+latent variable,latente variable
+latent variable,latenten variablen
+layered control system,geschichtetes steuerungssystem
+layered control system,mehrschichtiges steuerungssystem
+learning (…) transformer,lern (…) transformer
+learning (…) transformer,lernen (…) transformer
+learning (…) transformer,gelernt (…) transformer
+learning algorithm,lernalgorithmus
+learning algorithm,lernalgorithmen
+learning automata,lernautomat
+learning automata,lernende automaten
+learning automata,lernautomaten
+learning model,lernmodell
+learning model,lernmodells
+link prediction,verknüpfungsvorhersage
+link prediction,kantenvorhersage
+link prediction,link-vorhersage
+logistic regression,logistische regression
+long short term memory,langes kurzzeitgedächtnis
+long short term memory,lang-kurzzeitgedächtnis
+long short term memory,langzeit-kurzzeitgedächtnis
+machine intelligence,maschinelle intelligenz
+machine intelligence,maschinenintelligenz
+machine learning,maschinelles lernen
+machine learning,maschinellen lernens
+machine learning,maschinellen lernen
+machine learning,maschinenlernen
+machine learning model,maschinelles lernmodell
+machine learning model,maschinenlernmodell
+machine learning model,modell des maschinellen lernens
+machine translation,maschinelle übersetzung
+machine translation,maschinellen übersetzung
+machine vision,maschinelles sehen
+machine vision,bildverarbeitungssystem
+machine vision,maschinensehen
+Markovian,markowsch
+Markovian,markovsch
+Markovian,markov-kette
+Markovian,markow-kette
+memetic algorithm,memetischer algorithmus
+meta learning,meta-lernen
+meta learning,metalernen
+model training,modelltraining
+model training,trainieren des modells
+model training,training des modells
+motion planning,bewegungsplanung
+motion planning,bewegungsbahnplanung
+multi agent system,multiagentensystem
+multi agent system,multi-agenten-system
+multi agent system,mehragentensystem
+multi label classification,mehrfachlabel-klassifizierung
+multi label classification,multilabel-klassifizierung
+multi label classification,mehrfachklassifizierung
+multi layer perceptron,mehrschichtiges perzeptron
+multi layer perceptron,mehrlagiges perzeptron
+multi objective evolutionary algorithm,mehrzieliger evolutionärer algorithmus
+multi objective evolutionary algorithm,multikriterieller evolutionärer algorithmus
+multi objective optimisation,mehrzieloptimierung
+multi objective optimisation,multikriterielle optimierung
+multi objective optimisation,mehrkriterielle optimierung
+multi sensor fusion,multisensorfusion
+multi sensor fusion,multisensor-datenfusion
+multi sensor fusion,mehrsensorfusion
+multi task learning,multitask-lernen
+multi task learning,mehraufgabenlernen
+multilayer perceptron,mehrschichtiges perzeptron
+multilayer perceptron,mehrschicht-perzeptron
+multilayer perceptron,mehrlagiges perzeptron
+multinomial naïve Bayes,multinomialer naiver bayes
+multinomial naïve Bayes,multinomialer naiver bayes-klassifikator
+naïve Bayes classifier,naiver bayes-klassifikator
+naïve Bayes classifier,naiver bayes-klassifizierer
+naïve Bayes classifier,naiver bayes
+natural gradient,natürlicher gradient
+natural gradient,natürlichen gradienten
+natural language,natürliche sprache
+natural language,natürlicher sprache
+natural language,natürlichsprachlich
+natural language generation,generierung natürlicher sprache
+natural language generation,natürlichsprachliche generierung
+natural language generation,sprachgenerierung
+natural language processing,verarbeitung natürlicher sprache
+natural language processing,natürliche sprachverarbeitung
+natural language processing,sprachverarbeitung
+natural language understanding,verstehen natürlicher sprache
+natural language understanding,verständnis natürlicher sprache
+natural language understanding,sprachverständnis
+nearest neighbour algorithm,nächster-nachbar-algorithmus
+nearest neighbour algorithm,nächste-nachbarn-algorithmus
+nearest neighbour algorithm,nächste-nachbarn-klassifikation
+neural architecture search,neuronale architektursuche
+neural machine translation,neuronale maschinelle übersetzung
+neural network,neuronales netz
+neural network,neuronales netzwerk
+neural network,neuronale netze
+neural network,neuronalen netzes
+neural network,neuronalen netzwerks
+neural network cnn,faltungsnetzwerk cnn
+neural network cnn,neuronales netz cnn
+neural network cnn,neuronales netzwerk cnn
+neural network model,neuronales netzmodell
+neural network model,neuronales netzwerkmodell
+neural network model,modell eines neuronalen netzes
+neural radiance field,neuronales strahlungsfeld
+neural radiance field,neuronale strahlungsfelder
+neural turing,neuronale turingmaschine
+neural turing,neuronale turing
+neural turing machine,neuronale turingmaschine
+neural turing machine,neuronale turing-maschine
+neuromorphic architecture,neuromorphe architektur
+neuromorphic computing,neuromorphes rechnen
+neuromorphic computing,neuromorphe datenverarbeitung
+neuromorphic computing,neuromorphe berechnung
+neuromorphic engineering,neuromorphe technik
+non negative matrix factorisation,nichtnegative matrixfaktorisierung
+non negative matrix factorisation,nicht-negative matrixfaktorisierung
+object detection,objektdetektion
+object detection,objekterkennung
+object recognition,objekterkennung
+object recognition,gegenstandserkennung
+obstacle avoidance,hindernisvermeidung
+obstacle avoidance,hindernisumfahrung
+obstacle avoidance,hindernisausweichung
+one class learning,einklassenlernen
+one class learning,ein-klassen-lernen
+one shot learning,one-shot-lernen
+optical character recognition,optische zeichenerkennung
+optical character recognition,texterkennung
+optimisation for learning,optimierung für das lernen
+optimization for learning,optimierung für das lernen
+particle swarm optimisation,partikelschwarmoptimierung
+particle swarm optimisation,partikelschwarm-optimierung
+particle swarm optimisation,teilchenschwarmoptimierung
+pattern recognition,mustererkennung
+pedestrian detection,fußgängererkennung
+pedestrian detection,fußgängerdetektion
+pedestrian detection,fußgängererfassung
+planning algorithm,planungsalgorithmus
+policy gradient method,policy-gradient-verfahren
+policy gradient method,strategiegradientenverfahren
+Q learning,q-lernen
+Q learning,q-learning
+random field,zufallsfeld
+random field,zufallsfelder
+random forest,zufallswald
+random forest,entscheidungswald
+random forest,random-forest
+recommender system,empfehlungssystem
+recommender system,empfehlungssysteme
+recurrent neural network,rekurrentes neuronales netz
+recurrent neural network,rekurrentes neuronales netzwerk
+recurrent neural network,rekurrente neuronale netze
+regression tree,regressionsbaum
+regression tree,regressionsbäume
+reinforcement learning,bestärkendes lernen
+reinforcement learning,verstärkendes lernen
+reinforcement learning,verstärkungslernen
+reinforcement learning,bestärkungslernen
+relational learning,relationales lernen
+representation learning,repräsentationslernen
+representation learning,darstellungslernen
+robot interaction,roboterinteraktion
+robot interaction,roboter-interaktion
+robot learning,roboterlernen
+robot learning,lernender roboter
+rough set,grobmenge
+rough set,rough-set
+rough set,rough-set-theorie
+rule based learning,regelbasiertes lernen
+rule learning,regellernen
+rule learning,regelinduktion
+self driving car,selbstfahrendes auto
+self driving car,selbstfahrendes fahrzeug
+self driving car,selbstfahrendes kraftfahrzeug
+self organising map,selbstorganisierende karte
+self organising map,selbstorganisierende merkmalskarte
+self organising map,kohonen-karte
+self organising structure,selbstorganisierende struktur
+semi supervised learning,halbüberwachtes lernen
+semi supervised learning,teilüberwachtes lernen
+semi supervised learning,semi-überwachtes lernen
+semi supervised training,halbüberwachtes training
+semi supervised training,teilüberwachtes training
+sensor data fusion,sensordatenfusion
+sensor data fusion,fusion von sensordaten
+sensor fusion,sensorfusion
+sensor fusion,sensordatenfusion
+sentiment analysis,stimmungsanalyse
+sentiment analysis,sentimentanalyse
+sentiment analysis,meinungsanalyse
+service robot,serviceroboter
+service robot,dienstleistungsroboter
+similarity learning,ähnlichkeitslernen
+simultaneous localisation mapping,simultane lokalisierung und kartierung
+simultaneous localisation mapping,simultane lokalisierung und kartenerstellung
+single linkage clustering,single-linkage-clustering
+single linkage clustering,single-linkage-verfahren
+sparse representation,dünnbesetzte darstellung
+sparse representation,dünnbesetzte repräsentation
+sparse representation,spärliche darstellung
+spectral clustering,spektrales clustering
+spectral clustering,spektrale clusteranalyse
+speech recognition,spracherkennung
+speech recognition,spracherkennungssystem
+speech synthesis,sprachsynthese
+speech to text,sprache-zu-text
+speech to text,sprache-in-text
+speech to text,sprach-zu-text
+stacked generalisation,gestapelte generalisierung
+statistical relational learning,statistisches relationales lernen
+stochastic gradient,stochastischer gradient
+stochastic gradient,stochastischen gradienten
+stochastic gradient descent,stochastischer gradientenabstieg
+stochastic gradient descent,stochastisches gradientenverfahren
+stochastic gradient descent,stochastischen gradientenabstiegs
+supervised learning,überwachtes lernen
+supervised learning,überwachten lernens
+supervised training,überwachtes training
+supervised training,überwachten trainings
+support vector machine,stützvektormaschine
+support vector machine,support-vektor-maschine
+support vector machine,support-vector-maschine
+support vector regression,stützvektorregression
+support vector regression,support-vektor-regression
+swarm intelligence,schwarmintelligenz
+swarm optimization,schwarmoptimierung
+t s fuzzy system,t-s-fuzzy-system
+Takagi Sugeno fuzzy system,takagi-sugeno-fuzzy-system
+temporal difference learning,temporal-difference-lernen
+temporal difference learning,td-lernen
+text mining,textmining
+text mining,text-mining
+text to speech,text-zu-sprache
+text to speech,text-in-sprache
+topic model,themenmodell
+topic model,themenmodellierung
+training data,trainingsdaten
+training data,trainingsdatensatz
+training data,trainingsdatensätze
+trajectory planning,trajektorienplanung
+trajectory planning,bahnplanung
+trajectory tracking,trajektorienverfolgung
+trajectory tracking,bahnverfolgung
+transfer learning,transferlernen
+transfer learning,transfer-lernen
+trust region policy optimisation,vertrauensbereich-strategieoptimierung
+unmanned aerial vehicle,unbemanntes luftfahrzeug
+unmanned aerial vehicle,unbemanntes fluggerät
+unmanned aerial vehicle,unbemannten luftfahrzeugs
+unsupervised learning,unüberwachtes lernen
+unsupervised learning,unüberwachten lernens
+unsupervised training,unüberwachtes training
+unsupervised training,unüberwachten trainings
+variational inference,variationsinferenz
+variational inference,variationale inferenz
+vector machine,vektormaschine
+vector machine,stützvektormaschine
+virtual assistant,virtueller assistent
+virtual assistant,virtuellen assistenten
+virtual assistant,sprachassistent
+visual servoing,visuelle servoregelung
+visual servoing,bildbasierte regelung
+visual servoing,visuelle regelung

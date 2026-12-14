@@ -1,0 +1,680 @@
+keyword_en,term
+action recognition,行動認識
+action recognition,動作認識
+action recognition,アクション認識
+activity recognition,行動認識
+activity recognition,活動認識
+activity recognition,アクティビティ認識
+adaptive boosting,適応的ブースティング
+adaptive boosting,アダプティブブースティング
+adaptive boosting,適応型ブースティング
+adversarial learning,敵対的学習
+adversarial network,敵対的ネットワーク
+adversarial network,敵対ネットワーク
+ai algorithm,人工知能アルゴリズム
+ai algorithm,AIアルゴリズム
+ai chipset,AIチップ
+ai chipset,人工知能チップ
+algorithmic of ai,人工知能のアルゴリズム
+algorithmic of ai,AIのアルゴリズム
+ambient intelligence,アンビエントインテリジェンス
+ambient intelligence,環境知能
+answer set program,解集合プログラミング
+answer set program,解集合プログラム
+answer set program,アンサーセットプログラミング
+ant colony,蟻コロニー
+ant colony,アントコロニー
+ant colony,蟻群
+ant colony,アリコロニー
+ant colony optimisation,蟻コロニー最適化
+ant colony optimisation,アントコロニー最適化
+ant colony optimisation,蟻群最適化
+ant colony optimisation,アリコロニー最適化
+artificial bee colony algorithm,人工蜂コロニーアルゴリズム
+artificial bee colony algorithm,人工蜂群アルゴリズム
+artificial bee colony algorithm,ABCアルゴリズム
+artificial evolution,人工進化
+artificial intelligence,人工知能
+artificial intelligence,アーティフィシャルインテリジェンス
+artificial neural network,人工ニューラルネットワーク
+artificial neural network,人工神経回路網
+artificial neural network,人工ニューラルネット
+artificial neural network,人工神経ネットワーク
+association rule,相関ルール
+association rule,アソシエーションルール
+association rule,連関規則
+association rule,相関規則
+attention (…) transformer,アテンション(…)トランスフォーマ
+attention (…) transformer,注意(…)トランスフォーマ
+attention based,アテンションベース
+attention based,注意ベース
+attention based,アテンションに基づ
+attention based,注意機構に基づ
+autoencoder,オートエンコーダ
+autoencoder,自己符号化器
+autoencoder,自己符号化
+autoencoder,オートエンコーダー
+automated planning,自動プランニング
+automated planning,自動計画立案
+automated scheduling,自動スケジューリング
+autonomic computing,自律コンピューティング
+autonomic computing,オートノミックコンピューティング
+autonomous car,自動運転車
+autonomous car,自律走行車
+autonomous car,自律運転車
+autonomous car,自動運転自動車
+autonomous vehicle,自動運転車両
+autonomous vehicle,自律走行車両
+autonomous vehicle,自律移動体
+autonomous vehicle,自律車両
+autonomous vehicle,自動運転車
+autonomous vehicle,自律走行車
+autonomous weapon,自律型兵器
+autonomous weapon,自律兵器
+autonomous weapon,自律型致死兵器
+backpropagation,誤差逆伝播
+backpropagation,誤差逆伝搬
+backpropagation,逆誤差伝播
+backpropagation,逆誤差伝搬
+backpropagation,バックプロパゲーション
+backpropagation,逆伝播法
+bayes network,ベイズネットワーク
+bayes network,ベイジアンネットワーク
+Bayesian learning,ベイズ学習
+Bayesian learning,ベイジアン学習
+bayesian network,ベイジアンネットワーク
+bayesian network,ベイズネットワーク
+bayesian network,ベイジアン・ネットワーク
+bee colony,蜂コロニー
+bee colony,ビーコロニー
+bee colony,蜂群
+blind signal separation,ブラインド信号分離
+blind signal separation,ブラインド音源分離
+blind signal separation,ブラインド分離
+bootstrap aggregation,ブートストラップアグリゲーション
+bootstrap aggregation,バギング
+brain computer interface,ブレインコンピュータインタフェース
+brain computer interface,ブレインコンピュータインターフェース
+brain computer interface,ブレインコンピューターインターフェース
+brain computer interface,ブレイン・コンピュータ・インタフェース
+brain computer interface,ブレイン・マシン・インタフェース
+brain computer interface,ブレインマシンインタフェース
+brain computer interface,ブレインマシンインターフェース
+brain computer interface,脳コンピュータインタフェース
+brain computer interface,脳コンピュータインターフェース
+classification tree,分類木
+classification tree,決定木分類
+cluster analysis,クラスタ分析
+cluster analysis,クラスター分析
+cluster analysis,クラスタリング分析
+cognitive automation,コグニティブオートメーション
+cognitive automation,認知自動化
+cognitive computing,コグニティブコンピューティング
+cognitive computing,認知コンピューティング
+cognitive insight system,コグニティブインサイトシステム
+cognitive modelling,認知モデリング
+cognitive modelling,コグニティブモデリング
+cognitive robotic,コグニティブロボット
+cognitive robotic,認知ロボット
+collaborative filtering,協調フィルタリング
+collaborative filtering,協調フィルタ
+collision avoidance,衝突回避
+community detection,コミュニティ検出
+community detection,コミュニティ抽出
+computational intelligence,計算知能
+computational intelligence,コンピュテーショナルインテリジェンス
+computational pathology,計算病理
+computational pathology,コンピュテーショナルパソロジー
+computational pathology,デジタル病理
+computer vision,コンピュータビジョン
+computer vision,コンピュータービジョン
+computer vision,コンピュータ・ビジョン
+computer vision,コンピュータ視覚
+connectionis,コネクショニズム
+connectionis,コネクショニスト
+convolutional neural,畳み込みニューラル
+convolutional neural,畳込みニューラル
+convolutional neural,畳み込み神経
+convolutional neural,畳込み神経
+convolutional neural,コンボリューショナルニューラル
+convolutional neural network,畳み込みニューラルネットワーク
+convolutional neural network,畳込みニューラルネットワーク
+convolutional neural network,畳み込みニューラルネット
+convolutional neural network,畳込みニューラルネット
+convolutional neural network,畳み込み神経回路網
+convolutional neural network,コンボリューショナルニューラルネットワーク
+decision model,意思決定モデル
+decision model,決定モデル
+decision tree,決定木
+decision tree,ディシジョンツリー
+decision tree,デシジョンツリー
+decision tree,判定木
+deep belief network,ディープビリーフネットワーク
+deep belief network,深層信念ネットワーク
+deep belief network,ディープ・ビリーフ・ネットワーク
+deep convolutional neural network,深層畳み込みニューラルネットワーク
+deep convolutional neural network,深層畳込みニューラルネットワーク
+deep convolutional neural network,ディープ畳み込みニューラルネットワーク
+deep convolutional neural network,ディープ畳込みニューラルネットワーク
+deep convolutional neural network,ディープコンボリューショナルニューラルネットワーク
+deep learning,深層学習
+deep learning,ディープラーニング
+deep learning,ディープ・ラーニング
+deep learning model,深層学習モデル
+deep learning model,ディープラーニングモデル
+deep neural,ディープニューラル
+deep neural,深層ニューラル
+deep neural,深層神経
+deep neural,ディープ・ニューラル
+deep neural network,ディープニューラルネットワーク
+deep neural network,深層ニューラルネットワーク
+deep neural network,ディープニューラルネット
+deep neural network,深層ニューラルネット
+deep neural network,深層神経回路網
+deep neural network,ディープ・ニューラル・ネットワーク
+deep reinforcement learning,深層強化学習
+deep reinforcement learning,ディープ強化学習
+dictionary learning,辞書学習
+differential evolution algorithm,差分進化アルゴリズム
+differential evolution algorithm,差分進化法
+differential evolution algorithm,ディファレンシャルエボリューション
+diffusion model,拡散モデル
+diffusion model,ディフュージョンモデル
+dimensionality reduction,次元削減
+dimensionality reduction,次元圧縮
+dimensionality reduction,次元縮約
+dimensionality reduction,次元縮小
+dimensionality reduction,次元低減
+driverless car,無人運転車
+driverless car,ドライバーレス車
+driverless car,無人自動車
+driverless vehicle,無人運転車両
+driverless vehicle,ドライバーレス車両
+driverless vehicle,無人走行車両
+dynamic time warping,動的時間伸縮
+dynamic time warping,動的時間伸縮法
+dynamic time warping,ダイナミックタイムワーピング
+dynamic time warping,動的時間ワーピング
+embedding,埋め込みベクトル
+embedding,埋込みベクトル
+embedding,埋め込み表現
+embedding,埋込み表現
+embedding,単語埋め込み
+embedding,単語埋込み
+embedding,エンベディング
+embedding,エンベッディング
+embedding,埋め込み空間
+emotion recognition,感情認識
+emotion recognition,情動認識
+emotion recognition,感情推定
+ensemble learning,アンサンブル学習
+evolutionary algorithm,進化的アルゴリズム
+evolutionary algorithm,進化アルゴリズム
+evolutionary algorithm,進化型アルゴリズム
+evolutionary computation,進化的計算
+evolutionary computation,進化計算
+evolutionary robotic,進化ロボティクス
+evolutionary robotic,進化ロボット
+expert system,エキスパートシステム
+expert system,専門家システム
+expert system,エキスパート・システム
+extreme machine learning,エクストリームラーニングマシン
+extreme machine learning,極限学習機
+face recognition,顔認識
+face recognition,顔認証
+face recognition,顔識別
+facial expression recognition,表情認識
+facial expression recognition,顔表情認識
+factorisation machine,因子分解機
+factorisation machine,ファクタリゼーションマシン
+feature engineering,特徴量エンジニアリング
+feature engineering,特徴エンジニアリング
+feature extraction,特徴抽出
+feature extraction,特徴量抽出
+feature extraction,特徴量の抽出
+feature extraction,特徴の抽出
+feature learning,特徴学習
+feature learning,特徴量学習
+feature selection,特徴選択
+feature selection,特徴量選択
+feature selection,特徴量の選択
+federated learning,連合学習
+federated learning,フェデレーテッドラーニング
+federated learning,フェデレーテッド学習
+federated learning,連邦学習
+firefly algorithm,ホタルアルゴリズム
+firefly algorithm,蛍アルゴリズム
+fuzzy c,ファジィc平均
+fuzzy c,ファジーc平均
+fuzzy c,ファジィC平均
+fuzzy c,ファジーC平均
+fuzzy c,ファジィcミーンズ
+fuzzy c,ファジィCミーンズ
+fuzzy c,ファジーCミーンズ
+fuzzy c,ファジーcミーンズ
+fuzzy environment,ファジィ環境
+fuzzy environment,ファジー環境
+fuzzy logic,ファジィ論理
+fuzzy logic,ファジー論理
+fuzzy logic,ファジィロジック
+fuzzy logic,ファジーロジック
+fuzzy number,ファジィ数
+fuzzy number,ファジー数
+fuzzy set,ファジィ集合
+fuzzy set,ファジー集合
+fuzzy set,ファジィセット
+fuzzy set,ファジーセット
+fuzzy system,ファジィシステム
+fuzzy system,ファジーシステム
+gaussian mixture model,混合ガウスモデル
+gaussian mixture model,ガウス混合モデル
+gaussian mixture model,混合ガウス分布モデル
+gaussian mixture model,ガウシアン混合モデル
+gaussian process,ガウス過程
+gaussian process,ガウシアンプロセス
+gaussian process,ガウス過程回帰
+generation model,生成モデル
+generative adversarial network,敵対的生成ネットワーク
+generative adversarial network,敵対生成ネットワーク
+generative adversarial network,生成的敵対ネットワーク
+generative adversarial network,敵対的生成ネット
+generative ai,生成AI
+generative ai,生成系AI
+generative ai,生成型AI
+generative ai,生成人工知能
+generative ai,生成的人工知能
+generative ai,ジェネレーティブAI
+genetic algorithm,遺伝的アルゴリズム
+genetic algorithm,遺伝アルゴリズム
+genetic programming,遺伝的プログラミング
+gesture recognition,ジェスチャ認識
+gesture recognition,ジェスチャー認識
+gesture recognition,身振り認識
+gradient boosting,勾配ブースティング
+gradient boosting,グラディエントブースティング
+gradient boosting,勾配ブースト
+gradient tree boosting,勾配木ブースティング
+gradient tree boosting,勾配ブースティング木
+gradient tree boosting,勾配ブースティング決定木
+graph convolutional network,グラフ畳み込みネットワーク
+graph convolutional network,グラフ畳込みネットワーク
+graph convolutional network,グラフ畳み込みニューラルネットワーク
+graph convolutional network,グラフコンボリューショナルネットワーク
+graph neural,グラフニューラル
+graph neural network,グラフニューラルネットワーク
+graph neural network,グラフニューラルネット
+graphical model,グラフィカルモデル
+graphical model,グラフィカル・モデル
+gravitational search algorithm,重力探索アルゴリズム
+hebbian learning,ヘブ学習
+hebbian learning,ヘッブ学習
+hebbian learning,ヘブ則
+hidden markov model,隠れマルコフモデル
+hierarchical clustering,階層的クラスタリング
+hierarchical clustering,階層クラスタリング
+hierarchical clustering,階層型クラスタリング
+high dimensional data,高次元データ
+high dimensional feature,高次元特徴
+high dimensional feature,高次元の特徴
+high dimensional input,高次元入力
+high dimensional input,高次元の入力
+high dimensional model,高次元モデル
+Hough transformer,ハフ変換
+human action recognition,人間行動認識
+human action recognition,人物行動認識
+human action recognition,人の行動認識
+human action recognition,人物動作認識
+human activity recognition,人間活動認識
+human activity recognition,人間行動認識
+human activity recognition,人物行動認識
+human aware artificial intelligence,人間を考慮した人工知能
+human aware artificial intelligence,ヒューマンアウェア
+human robot interaction,ヒューマンロボットインタラクション
+human robot interaction,人間ロボット間インタラクション
+human robot interaction,人とロボットのインタラクション
+human robot interaction,人間とロボットのインタラクション
+human robot interaction,人間ロボット相互作用
+humanoid robot,人型ロボット
+humanoid robot,ヒューマノイドロボット
+humanoid robot,ヒト型ロボット
+humanoid robot,人間型ロボット
+hybrid ai,ハイブリッドAI
+hybrid ai,ハイブリッド人工知能
+image classification,画像分類
+image processing,画像処理
+image recognition,画像認識
+image retrieval,画像検索
+image segmentation,画像セグメンテーション
+independent component analysis,独立成分分析
+inductive logic,帰納論理
+inductive logic programm,帰納論理プログラミング
+inductive monitoring,帰納的監視
+inductive monitoring,インダクティブモニタリング
+instance based learning,インスタンスベース学習
+instance based learning,事例ベース学習
+instance based learning,インスタンスベースの学習
+intelligence augmentation,知能増幅
+intelligence augmentation,知能拡張
+intelligence augmentation,インテリジェンスオーグメンテーション
+intelligent agent,知的エージェント
+intelligent agent,インテリジェントエージェント
+intelligent classifier,知的分類器
+intelligent classifier,インテリジェント分類器
+intelligent geometric computing,知的幾何計算
+intelligent geometric computing,インテリジェント幾何計算
+intelligent infrastructure,インテリジェントインフラ
+intelligent infrastructure,知的インフラ
+intelligent software agent,知的ソフトウェアエージェント
+intelligent software agent,インテリジェントソフトウェアエージェント
+intelligent system,知的システム
+intelligent system,インテリジェントシステム
+intelligent system,知能システム
+intuitionistic fuzzy set,直観的ファジィ集合
+intuitionistic fuzzy set,直観ファジィ集合
+intuitionistic fuzzy set,直観主義ファジィ集合
+intuitionistic fuzzy set,直観的ファジー集合
+K means,k平均
+K means,K平均
+K means,kミーンズ
+K means,Kミーンズ
+K means,k-means法
+K means,K-means法
+Kernel learning,カーネル学習
+language (…) transformer,言語(…)トランスフォーマ
+language model,言語モデル
+large language,大規模言語
+large language model,大規模言語モデル
+latent dirichlet allocation,潜在的ディリクレ配分
+latent dirichlet allocation,潜在ディリクレ配分
+latent semantic analysis,潜在意味解析
+latent semantic analysis,潜在的意味解析
+latent semantic analysis,潜在意味分析
+latent variable,潜在変数
+layered control system,階層型制御システム
+layered control system,階層制御システム
+learning (…) transformer,学習(…)トランスフォーマ
+learning algorithm,学習アルゴリズム
+learning automata,学習オートマトン
+learning automata,学習オートマタ
+learning model,学習モデル
+learning model,学習済みモデル
+learning model,学習済モデル
+link prediction,リンク予測
+logistic regression,ロジスティック回帰
+long short term memory,長短期記憶
+long short term memory,ロングショートタームメモリ
+long short term memory,長・短期記憶
+long short term memory,長期短期記憶
+machine intelligence,機械知能
+machine intelligence,マシンインテリジェンス
+machine learning,機械学習
+machine learning,マシンラーニング
+machine learning,マシン・ラーニング
+machine learning model,機械学習モデル
+machine translation,機械翻訳
+machine vision,マシンビジョン
+machine vision,機械視覚
+machine vision,マシン・ビジョン
+Markovian,マルコフ性
+Markovian,マルコフ的
+Markovian,マルコフ過程
+memetic algorithm,ミーム的アルゴリズム
+memetic algorithm,ミーメティックアルゴリズム
+meta learning,メタ学習
+meta learning,メタラーニング
+model training,モデル学習
+model training,モデルの学習
+model training,モデル訓練
+model training,モデルのトレーニング
+model training,モデルの訓練
+motion planning,動作計画
+motion planning,モーションプランニング
+motion planning,運動計画
+multi agent system,マルチエージェントシステム
+multi agent system,マルチエージェント・システム
+multi label classification,マルチラベル分類
+multi label classification,多ラベル分類
+multi layer perceptron,多層パーセプトロン
+multi layer perceptron,マルチレイヤパーセプトロン
+multi layer perceptron,マルチレイヤーパーセプトロン
+multi objective evolutionary algorithm,多目的進化アルゴリズム
+multi objective evolutionary algorithm,多目的進化的アルゴリズム
+multi objective evolutionary algorithm,多目的進化型アルゴリズム
+multi objective optimisation,多目的最適化
+multi sensor fusion,マルチセンサフュージョン
+multi sensor fusion,マルチセンサーフュージョン
+multi sensor fusion,マルチセンサ融合
+multi sensor fusion,複数センサ融合
+multi sensor fusion,マルチセンサー融合
+multi task learning,マルチタスク学習
+multi task learning,多タスク学習
+multilayer perceptron,多層パーセプトロン
+multilayer perceptron,マルチレイヤパーセプトロン
+multilayer perceptron,マルチレイヤーパーセプトロン
+multinomial naïve Bayes,多項ナイーブベイズ
+multinomial naïve Bayes,多項式ナイーブベイズ
+multinomial naïve Bayes,多項単純ベイズ
+naïve Bayes classifier,ナイーブベイズ分類器
+naïve Bayes classifier,単純ベイズ分類器
+naïve Bayes classifier,ナイーブベイズ識別器
+natural gradient,自然勾配
+natural language,自然言語
+natural language generation,自然言語生成
+natural language processing,自然言語処理
+natural language understanding,自然言語理解
+nearest neighbour algorithm,最近傍法
+nearest neighbour algorithm,最近傍アルゴリズム
+nearest neighbour algorithm,最近傍探索
+nearest neighbour algorithm,k近傍法
+nearest neighbour algorithm,K近傍法
+neural architecture search,ニューラルアーキテクチャ探索
+neural architecture search,ニューラルアーキテクチャサーチ
+neural architecture search,ニューラルアーキテクチャー探索
+neural machine translation,ニューラル機械翻訳
+neural machine translation,ニューラルマシン翻訳
+neural network,ニューラルネットワーク
+neural network,ニューラルネット
+neural network,神経回路網
+neural network,神経ネットワーク
+neural network cnn,ニューラルネットワーク(CNN)
+neural network cnn,ニューラルネットワークCNN
+neural network model,ニューラルネットワークモデル
+neural network model,ニューラルネットモデル
+neural network model,神経回路網モデル
+neural radiance field,ニューラル放射輝度場
+neural radiance field,ニューラル放射場
+neural radiance field,ニューラルラディアンスフィールド
+neural radiance field,神経放射場
+neural turing,ニューラルチューリング
+neural turing machine,ニューラルチューリングマシン
+neuromorphic architecture,ニューロモルフィックアーキテクチャ
+neuromorphic architecture,ニューロモーフィックアーキテクチャ
+neuromorphic computing,ニューロモルフィックコンピューティング
+neuromorphic computing,ニューロモーフィックコンピューティング
+neuromorphic engineering,ニューロモルフィック工学
+neuromorphic engineering,ニューロモーフィック工学
+neuromorphic engineering,ニューロモルフィックエンジニアリング
+non negative matrix factorisation,非負値行列因子分解
+non negative matrix factorisation,非負行列因子分解
+non negative matrix factorisation,非負値行列分解
+object detection,物体検出
+object detection,オブジェクト検出
+object detection,物体検知
+object recognition,物体認識
+object recognition,オブジェクト認識
+obstacle avoidance,障害物回避
+one class learning,1クラス学習
+one class learning,ワンクラス学習
+one class learning,一クラス学習
+one shot learning,ワンショット学習
+one shot learning,1ショット学習
+one shot learning,ワンショットラーニング
+optical character recognition,光学文字認識
+optical character recognition,光学的文字認識
+optimisation for learning,学習のための最適化
+optimization for learning,学習のための最適化
+particle swarm optimisation,粒子群最適化
+particle swarm optimisation,パーティクルスウォーム最適化
+pattern recognition,パターン認識
+pedestrian detection,歩行者検出
+pedestrian detection,歩行者検知
+planning algorithm,計画アルゴリズム
+planning algorithm,プランニングアルゴリズム
+policy gradient method,方策勾配法
+policy gradient method,方策勾配
+policy gradient method,ポリシー勾配法
+policy gradient method,ポリシーグラディエント
+Q learning,Q学習
+Q learning,Qラーニング
+random field,確率場
+random field,ランダム場
+random forest,ランダムフォレスト
+random forest,ランダム・フォレスト
+recommender system,推薦システム
+recommender system,レコメンドシステム
+recommender system,レコメンダシステム
+recommender system,レコメンダーシステム
+recommender system,レコメンデーションシステム
+recurrent neural network,再帰型ニューラルネットワーク
+recurrent neural network,リカレントニューラルネットワーク
+recurrent neural network,再帰的ニューラルネットワーク
+recurrent neural network,回帰型ニューラルネットワーク
+recurrent neural network,再帰ニューラルネットワーク
+recurrent neural network,リカレントニューラルネット
+regression tree,回帰木
+reinforcement learning,強化学習
+relational learning,関係学習
+relational learning,関係性学習
+representation learning,表現学習
+robot interaction,ロボットインタラクション
+robot interaction,ロボットとのインタラクション
+robot learning,ロボット学習
+rough set,ラフ集合
+rough set,ラフセット
+rule based learning,ルールベース学習
+rule learning,ルール学習
+rule learning,規則学習
+self driving car,自動運転車
+self driving car,自動運転自動車
+self driving car,セルフドライビングカー
+self organising map,自己組織化マップ
+self organising map,自己組織化写像
+self organising map,自己組織マップ
+self organising structure,自己組織化構造
+semi supervised learning,半教師あり学習
+semi supervised learning,半教師付き学習
+semi supervised learning,半教師学習
+semi supervised learning,半教師有り学習
+semi supervised training,半教師あり訓練
+semi supervised training,半教師ありトレーニング
+semi supervised training,半教師付き訓練
+sensor data fusion,センサデータフュージョン
+sensor data fusion,センサーデータフュージョン
+sensor data fusion,センサデータ融合
+sensor data fusion,センサーデータ融合
+sensor fusion,センサフュージョン
+sensor fusion,センサーフュージョン
+sensor fusion,センサ融合
+sensor fusion,センサー融合
+sentiment analysis,感情分析
+sentiment analysis,センチメント分析
+sentiment analysis,評判分析
+sentiment analysis,感性分析
+service robot,サービスロボット
+similarity learning,類似度学習
+similarity learning,類似性学習
+simultaneous localisation mapping,自己位置推定と地図作成
+simultaneous localisation mapping,自己位置推定と環境地図作成
+simultaneous localisation mapping,自己位置推定及び地図作成
+simultaneous localisation mapping,自己位置推定および地図作成
+single linkage clustering,単連結クラスタリング
+sparse representation,スパース表現
+sparse representation,疎表現
+spectral clustering,スペクトラルクラスタリング
+spectral clustering,スペクトルクラスタリング
+speech recognition,音声認識
+speech synthesis,音声合成
+speech to text,音声テキスト変換
+speech to text,音声からテキスト
+speech to text,音声をテキストに変換
+speech to text,スピーチトゥテキスト
+stacked generalisation,スタック汎化
+stacked generalisation,スタッキング汎化
+statistical relational learning,統計的関係学習
+stochastic gradient,確率的勾配
+stochastic gradient descent,確率的勾配降下
+supervised learning,教師あり学習
+supervised learning,教師付き学習
+supervised learning,教師有り学習
+supervised learning,教師付学習
+supervised learning,教師あり機械学習
+supervised training,教師ありトレーニング
+supervised training,教師あり訓練
+supervised training,教師付き訓練
+support vector machine,サポートベクターマシン
+support vector machine,サポートベクトルマシン
+support vector machine,サポート・ベクター・マシン
+support vector machine,サポート・ベクトル・マシン
+support vector machine,サポートベクタマシン
+support vector machine,サポートベクタマシーン
+support vector regression,サポートベクター回帰
+support vector regression,サポートベクトル回帰
+support vector regression,サポートベクタ回帰
+swarm intelligence,群知能
+swarm intelligence,スウォームインテリジェンス
+swarm optimization,群最適化
+swarm optimization,スウォーム最適化
+t s fuzzy system,T-Sファジィ
+t s fuzzy system,T-Sファジー
+t s fuzzy system,TSファジィ
+t s fuzzy system,TSファジー
+Takagi Sugeno fuzzy system,高木・菅野ファジィ
+Takagi Sugeno fuzzy system,高木菅野ファジィ
+Takagi Sugeno fuzzy system,高木-菅野ファジィ
+Takagi Sugeno fuzzy system,高木・菅野型ファジィ
+Takagi Sugeno fuzzy system,高木・菅野ファジー
+Takagi Sugeno fuzzy system,高木菅野ファジー
+temporal difference learning,時間差分学習
+temporal difference learning,TD学習
+text mining,テキストマイニング
+text to speech,テキスト音声変換
+text to speech,テキスト読み上げ
+text to speech,テキストから音声
+text to speech,テキストを音声に変換
+topic model,トピックモデル
+training data,学習データ
+training data,訓練データ
+training data,教師データ
+training data,トレーニングデータ
+training data,学習用データ
+training data,訓練用データ
+trajectory planning,軌道計画
+trajectory planning,軌跡計画
+trajectory planning,軌道生成計画
+trajectory tracking,軌道追従
+trajectory tracking,軌跡追従
+trajectory tracking,軌道追跡
+trajectory tracking,軌跡追跡
+transfer learning,転移学習
+trust region policy optimisation,信頼領域方策最適化
+trust region policy optimisation,信頼領域ポリシー最適化
+unmanned aerial vehicle,無人航空機
+unmanned aerial vehicle,無人飛行体
+unmanned aerial vehicle,無人飛行機
+unmanned aerial vehicle,無人機
+unsupervised learning,教師なし学習
+unsupervised learning,教師無し学習
+unsupervised training,教師なし訓練
+unsupervised training,教師なしトレーニング
+unsupervised training,教師無し訓練
+variational inference,変分推論
+variational inference,変分推定
+vector machine,ベクターマシン
+vector machine,ベクトルマシン
+vector machine,ベクタマシン
+virtual assistant,バーチャルアシスタント
+virtual assistant,仮想アシスタント
+virtual assistant,音声アシスタント
+visual servoing,ビジュアルサーボ
+visual servoing,視覚サーボ
+visual servoing,ビジュアルサーボイング
